@@ -109,7 +109,9 @@ print("Output Power:", Pin-loss, "dBm")
 print("Insertion Loss:", loss, "dB")
 ```
 ## TABULATION
-<img width="1280" height="710" alt="image" src="https://github.com/user-attachments/assets/ff75443a-a521-4a42-be61-8761aeecde0a" />
+
+
+<img width="1600" height="1158" alt="WhatsApp Image 2026-12-08 at 11 14 13 PM" src="https://github.com/user-attachments/assets/42c9b465-2a22-4a4b-9c58-6a57e5c579eb" />
 
 ## Output
 <img width="567" height="455" alt="image" src="https://github.com/user-attachments/assets/a92f9b3d-0b7a-4bb1-99be-3ca4f2eb14a9" />
